@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Posicionamento Absoluto</title>
+    <style>
+        :root {
+            --eduardo: #242424;
+            --azul: #0000ff;
+            --vermelho: #ff0000;
+            --verde:#7cfc00;
+            --laranja:#fc9700;
+            --roxo: #9700fc;
+            --amarelo: #fcf800;
+            --azulbebê: #00ced1;
+            --gatinho: url(Gato....jpg);
+        }
+        body {
+            background-color:  var(--eduardo);
+        }
+
+        /* #main {
+            position: absolute;
+            width: 800px;
+            height: 1000px;
+            background-color: #0000ff;
+            left: 50%;
+            margin-left: -400px;
+        } */
+         
+        *{
+            margin: 0 auto;
+            
+        }
+        #main{
+            position: relative;
+            width: 800px;
+            height: 1000px;
+            background-color: var();
+        }
+        
+        
+        #imagem {
+            position: absolute;
+            width: 500px;
+            height: 1000px;
+            background-color: #ff0000;
+            top: 0px;
+            left: 0px;
+            background-image: var(--gatinho);
+            background-size: cover;
+        }
+        #bt1{
+            position: absolute;
+            width: 300px;
+            height: 200px;
+            background-color: #7cfc00;
+            top: 0px;
+            left: 500px;
+        }
+        #bt2{
+            position: absolute;
+            width: 300px;
+            height: 200px;
+            background-color: #fc9700;
+            top: 200px;
+            left: 500px;
+        }
+        #bt3{
+            position: absolute;
+            width: 300px;
+            height: 200px;
+            background-color: #9700fc;
+            top: 400px;
+            left: 500px;
+        }
+        #bt4{
+            position: absolute;
+            width: 300px;
+            height: 200px;
+            background-color: #fcf800;
+            top: 600px;
+            left: 500px;
+        }
+        #bt5{
+            position: absolute;
+            width: 300px;
+            height: 200px;
+            background-color: #00ced1;
+            top: 800px;
+            left: 500px;
+        }
+    </style>
+</head>
+<body>
+    <div id="main">
+        <div id="imagem">imagem</div>
+        <div id="bt1">bt1</div>
+        <div id="bt2">bt2</div>
+        <div id="bt3">bt3</div>
+        <div id="bt4">bt4</div>
+        <div id="bt5">bt5</div>
+    </div>
+    
+</body>
+</html>
